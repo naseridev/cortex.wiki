@@ -1,5 +1,3 @@
-# Cortex Password Manager - User Guide
-
 Complete guide for using Cortex Password Manager with detailed examples and troubleshooting.
 
 ## Table of Contents
